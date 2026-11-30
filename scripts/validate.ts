@@ -9,6 +9,7 @@
  *   5. a leaderboard referencing a dataset or paper id that does not exist
  *   6. an entry whose `task` is not a known task id
  *   7. a paper venue with no tone in venues.yaml
+ *   8. a submit-resource task option that is not `<id> — <name>` from tasks.yaml
  *
  * Exits non-zero with a grouped, file-anchored report.
  */
@@ -95,6 +96,21 @@ function listDir(sub: string): string[] {
 // ---- tasks (the referential backbone) --------------------------------------
 const tasks = loadList(resolve(dataDir, 'tasks.yaml'), TaskSchema);
 const taskIds = new Set(tasks.map((t) => t.id));
+
+// The contribute form prefills the issue form with `<id> — <name>`. GitHub selects a
+// dropdown option only on an exact match, so the template lists every task that way.
+const submitTemplate = '.github/ISSUE_TEMPLATE/submit-resource.yml';
+const submitFields = read(resolve(root, submitTemplate)).body as { id?: string; attributes: { options?: string[] } }[];
+const taskOptions = (submitFields.find((f) => f.id === 'task')?.attributes.options ?? []).filter(
+  (o) => o !== '(none / new task)',
+);
+const taskLabels = tasks.map((t) => `${t.id} — ${t.name}`);
+for (const label of taskLabels) {
+  if (!taskOptions.includes(label)) fail(submitTemplate, `task option '${label}' is missing`);
+}
+for (const option of taskOptions) {
+  if (!taskLabels.includes(option)) fail(submitTemplate, `task option '${option}' is not a task in tasks.yaml`);
+}
 
 function checkDuplicates(kind: string, items: { id: string }[], where: Map<string, string>) {
   const seen = new Map<string, string>();
