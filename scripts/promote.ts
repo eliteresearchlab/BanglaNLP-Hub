@@ -115,7 +115,7 @@ const venueRules: [RegExp, string][] = [
 ];
 
 const rules: [RegExp, string][] = [
-  [/hate|offensive|abusive|toxic|violence.inciting|troll|cyberbull|aggress|profane|obscene|misogyn/, 'hate'],
+  [/hate|offensive|abusive|toxic|derogatory|\bslurs?\b|violence.inciting|troll|cyberbull|aggress|profane|obscene|misogyn/, 'hate'],
   // Bias / stereotype / fairness papers evaluate language models rather than
   // classify sentiment, so they belong with the LLM benchmarks, not here.
   [/\bbias\b|stereotyp|political inclination|honorific|fairness/, 'llm'],

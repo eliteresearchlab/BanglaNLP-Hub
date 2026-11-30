@@ -81,7 +81,7 @@ const onlySource = argOf('--source');
 const LIMIT = Number(argOf('--limit') ?? 60);
 const UA = 'BanglaNLP-Hub-discover/1.0 (+https://github.com/eliteresearchlab/BanglaNLP-Hub)';
 
-const TERMS = /\b(bangla|bengali|banglish|bn-|bangladesh)/i;
+const TERMS = /\b(bangla|bengali|banglish|bangladesh)/i;
 const fieldPatterns = {
   title: /\n\s*title\s*=\s*"([\s\S]*?)"\s*,?\n/i,
   url: /\n\s*url\s*=\s*"([\s\S]*?)"\s*,?\n/i,
