@@ -62,3 +62,10 @@
   year: 2006
   link: https://doi.org/10.1080/09296170500500843
   task: readab
+- id: sinha-etal-2016-effect
+  title: Effect of Syntactic Features in Bangla Sentence Comprehension
+  authors: Sinha et al.
+  venue: ICON
+  year: 2016
+  link: https://aclanthology.org/W16-6334/
+  task: readab
