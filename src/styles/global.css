@@ -560,7 +560,8 @@ html.dark .theme-moon { display: none; }
 .lbpanel + .note { border-block-start: 1px solid var(--rule); }
 
 /* ---- Home ---- */
-.hero { --columns: 16; overflow: clip; }
+/* Above the sections that follow, so the search results can hang below the hero. */
+.hero { --columns: 16; z-index: 1; }
 .hero-inner { display: flex; flex-direction: column; align-items: center; padding: clamp(3rem, 1.5rem + 5vw, 6rem) var(--pad) clamp(2.5rem, 1.5rem + 3vw, 4.5rem); text-align: center; }
 .hero.graph::before { mask-image: radial-gradient(60% 75% at 50% 50%, transparent 45%, #000 100%); }
 .hero h1 { font: 400 var(--text-hero)/1.02 var(--font-display); letter-spacing: -0.03em; font-variant-numeric: lining-nums proportional-nums; }
@@ -574,7 +575,9 @@ html.dark .theme-moon { display: none; }
 .example-query { position: relative; padding: 0; border: 0; background: none; text-decoration: underline; text-decoration-color: var(--border-control); text-underline-offset: 0.2em; }
 .example-query::after { content: ''; position: absolute; inset: -0.5rem 0; }
 .example-query:active { color: var(--mark); }
-/* The alphabet, one letter to a square, each hung from the line above it. */
+/* The alphabet, one letter to a square, each hung from the line above it.
+   The frame trims the columns to the hero without clipping the search results. */
+.letters-frame { position: absolute; inset: 0; z-index: -1; overflow: clip; pointer-events: none; }
 .letters {
   --cell: calc(100cqi / var(--columns));
   position: absolute;
