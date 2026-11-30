@@ -66,14 +66,7 @@ const DEAD_STATUSES = new Set(['404', '410']);
  * decision can be re-checked rather than inherited on trust. If a listed URL
  * becomes reachable again the run says so, and the entry should be deleted.
  */
-const KNOWN_UNREACHABLE = new Map<string, string>([
-  [
-    'https://doi.org/10.35444/ijana.2021.12611',
-    "publisher serves plain HTTP on port 443, so every HTTPS fetch fails; DOI is " +
-      "Crossref-registered and correct, and OpenAlex and Semantic Scholar list no " +
-      "mirror to switch to (checked 2026-09-07, #103)",
-  ],
-]);
+const KNOWN_UNREACHABLE = new Map<string, string>([]);
 
 type Link = { url: string; where: string; name: string };
 
