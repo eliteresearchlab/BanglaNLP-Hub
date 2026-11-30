@@ -698,7 +698,8 @@ html.switching-theme *, html.switching-theme *::before, html.switching-theme *::
   .navlink[aria-current='page']::after { inset-block: calc(50% - 0.1875rem) auto; inset-inline: auto 0.75rem; }
 } }
 @media (width < 48rem) {
-  .brand-name { display: none; }
+  /* Hidden from view, kept as the link's accessible name. */
+  .brand-name { position: absolute; inline-size: 1px; block-size: 1px; overflow: clip; clip-path: inset(50%); white-space: nowrap; }
   .cell > .plate { min-block-size: calc(3 * var(--line)); }
   [data-variant='nav'] .search-panel {
     position: fixed;
