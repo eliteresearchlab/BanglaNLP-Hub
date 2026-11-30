@@ -428,7 +428,7 @@ or link is now present in the published catalog.
 
 ## Model catalog audit
 
-The catalog has **20 unique model artifacts** with **26 task associations**. Models
+The catalog has **22 unique model artifacts** with **28 task associations**. Models
 are stored once in `data/models.yaml`; `tasks` records every relevant catalog task.
 Six duplicate task-specific records were collapsed without changing their links or
 task-page coverage. `stage` is present only when the model card establishes whether
