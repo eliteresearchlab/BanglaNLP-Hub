@@ -35,7 +35,10 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   questions, counted from the id lines of the raw files: dev 235, val 1,238 and test
   11,345. The test files have no answer column. A strict CSV reader rejects 90 of the
   141 files because quotes inside the text are not escaped, and in 78 of them a standard
-  reader splits or merges questions. 11 more files end in empty rows. Most questions
+  reader splits or merges questions. 11 more files end in empty rows. The missing
+  subjects are Bangladesh History, Bengali Language and Literature and High School
+  Bengali, with 240, 237 and 202 questions in Table 11 of the paper: 679 in all, the
+  whole gap between 13,497 and 12,818. Most questions
   in `urban_and_rural_planner_test.csv` and `middle_school_history_val.csv` have an
   empty answer option.
 * **Findings IJCNLP.** Three papers from `2025.findings-ijcnlp` were labelled `IJCNLP`
@@ -79,6 +82,28 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   [author README](https://github.com/avishek-018/BEmoC-Bengali-Emotion-Courpus).
   Three IEEE pages and one dblp page refuse automated reads; the IEEE DOI records
   name the same document numbers, and the dblp entry stays unconfirmed.
+* **Random sample.** A seeded random sample of 79 entries this audit had not changed
+  (346 fields) found 10 wrong fields in 6 entries. `breaso` is the one above. The others,
+  checked against the linked files:
+  * `squadbn` has 123,123 QA pairs in its release (train 118,117, validation 2,502,
+    test 2,504). The 132,777 came from Table 1 of the paper, which gives 127,771 training
+    records. Its year is now 2022: the translated set first appears in v3 of
+    [arXiv 2101.00204](https://arxiv.org/abs/2101.00204v3) (13 April 2022), the release
+    was first committed on 2022-04-11, and the paper is in Findings of NAACL 2022.
+  * `banfakenews2` has 60,544 rows in Kaggle version 1 (train 42,380, validation 9,082,
+    test 9,082), with labels 0 to 3. The paper reports 60,000 articles, 47,000 authentic
+    and 13,000 fake, so the description now attributes those numbers to the paper.
+  * `banglawriting` no longer lists 32,787 characters. The paper calls it the total, but
+    the 21,234 word labels hold 94,805 code points; 32,787 is the sum over the 5,470
+    distinct words.
+  * `mijanur-etal-2012-continuous-bangla-speech-segmentation-short` now names Rahman, as
+    the [paper's byline](https://thesai.org/Downloads/Volume3No11/Paper_21-Continuous_Bangla_Speech_Segmentation_using_Short-term_Speech_Features_Extraction_Approaches.pdf)
+    gives "Md. Mijanur Rahman"; Crossref records the family name as Mijanur.
+  * `khan-etal-2018-creation-connected-word-speech-corpus` stays `Khan et al.` Crossref
+    records the family name as Farukuzzaman Khan, but an ORCID record for Md Farukuzzaman
+    Khan gives Khan. In the same way `absa-p` keeps Dey: Crossref and MDPI record Kumar
+    Dey, while the second author's [ORCID record](https://orcid.org/0000-0002-2089-9557),
+    which lists this paper, gives Dey.
 * **Publisher copies gone (open).** `durga-etal-2020-sentiment-bangla-youtube-comments-machine`:
   on 2026-12-02 its JETIR PDF returned 404 to both link check user agents and to a browser,
   while the neighbouring `JETIR2011264.pdf` returned 200. A
