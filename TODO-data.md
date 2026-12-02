@@ -31,9 +31,12 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
 * **`breaso`** keeps the paper's 13,497 questions in 50 subjects (Table 1 of the
   [paper](https://aclanthology.org/2025.findings-emnlp.492.pdf)), the set behind its
   leaderboard rows. The linked [release](https://huggingface.co/datasets/krarit/b-reaso)
-  at revision `903a3f049b3c6bc29a2cf181e8ad2af2881128fd` has 47 subjects and 12,817
-  questions: dev 235, val 1,238 and test 11,344. Test answers are withheld, several
-  files break CSV quoting, and `art_studies_test.csv` skips id 275.
+  at revision `903a3f049b3c6bc29a2cf181e8ad2af2881128fd` has 47 subjects and 12,818
+  questions, counted from the id lines of the raw files: dev 235, val 1,238 and test
+  11,345. The test files have no answer column. 89 of the 141 files do not parse as
+  clean CSV, 78 of them because quotes inside the text are not escaped. Most questions
+  in `urban_and_rural_planner_test.csv` and `middle_school_history_val.csv` have an
+  empty answer option.
 * **Findings IJCNLP.** Three papers from `2025.findings-ijcnlp` were labelled `IJCNLP`
   because that volume's booktitle names the host conference. Their anthology pages say
   Findings. `promote.ts` now reads the volume from the anthology id, and `validate`
@@ -76,7 +79,7 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   [2026-04-25 archive copy](http://web.archive.org/web/20260425142714/https://www.jetir.org/papers/JETIR2011265.pdf)
   exists. A single missing PDF can mean a withdrawn paper, so whether to relink or
   remove it is a maintainer decision. `sikder-etal-2019-bengali-summarization-grammatical`:
-  the IJSTR PDF redirects to a site maintenance page; an
+  the IJSTR PDF redirects to a blank page on the IJSTR site; an
   [archive copy](http://web.archive.org/web/20260423055451/https://www.ijstr.org/final-print/june2019/Automatic-Text-Summarization-For-Bengali-Language-Including-Grammatical-Analysis.pdf)
   exists. Recheck both before changing either entry.
 
