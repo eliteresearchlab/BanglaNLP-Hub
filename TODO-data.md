@@ -18,6 +18,16 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   record for these papers. Settle them per publisher page before changing any.
 - **`deephateexplainer`** keeps `IEEE DSAA` 2021 while its link is the 2020 preprint.
 
+## Field audit against source records (2026-12-02)
+
+* **`openslr53`** now shows 218,703 utterances, the line count of the release's own
+  [`utt_spk_text.tsv`](https://openslr.org/resources/53/utt_spk_text.tsv) (508 speakers,
+  SHA256 `6386bbe83cd5f243c17ba3c5caffb2df0a6ffd19d341df844a603c8daa837c49`). The
+  [OpenSLR summary](https://openslr.org/53/) says about 196K, and Table 1 of the
+  [SLTU 2018 paper](https://www.isca-archive.org/sltu_2018/kjartansson18_sltu.pdf) gives
+  232,537 recordings, 229 hours and 508 speakers. The hours of the released subset are
+  not measured, so `sizeN` keeps the paper's 229 hours.
+
 ## Dataset release provenance (2026-10-23)
 
 | id | release evidence and caveat |
@@ -749,7 +759,6 @@ No source consulted states a figure, so these remain as inherited from the proto
 | id | field(s) | why |
 | --- | --- | --- |
 | `breaso` | 13,497 questions | HF viewer fails to parse the files; card states no count |
-| `openslr53` | 229 hrs | the page states ~196K utterances and no hours |
 | `snltr`, `commonvoice` | sizes | hosted off-platform — not machine-checkable |
 
 ### Unit inconsistency in `sizeN`
