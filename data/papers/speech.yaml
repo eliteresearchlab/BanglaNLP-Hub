@@ -289,10 +289,11 @@
 - id: oodspeech-p
   title: "OOD-Speech: A Large Bengali Speech Recognition Dataset for Out-of-Distribution Benchmarking"
   authors: Rakib et al.
-  venue: Interspeech
+  venue: arXiv
   year: 2023
   link: https://arxiv.org/abs/2305.09688
   task: speech
+  note: Accepted at Interspeech 2023 and later withdrawn from its proceedings.
 - id: nandi-etal-2023-pseudo
   title: Pseudo-Labeling for Domain-Agnostic Bangla Automatic Speech Recognition
   authors: Nandi et al.

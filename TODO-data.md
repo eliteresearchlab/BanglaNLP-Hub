@@ -41,6 +41,11 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   because that volume's booktitle names the host conference. Their anthology pages say
   Findings. `promote.ts` now reads the volume from the anthology id, and `validate`
   fails on an anthology Findings link without a Findings venue.
+* **Withdrawn paper.** `oodspeech-p` was labelled `Interspeech`. Its DOI
+  `10.21437/Interspeech.2023-2585` still has a Crossref record, but it resolves to a 404 on
+  the ISCA archive, and the Interspeech 2023 index no longer lists the paper. The first
+  author's CV says it was withdrawn from the proceedings. The entry now names the arXiv
+  preprint it links to and records the withdrawal in its note.
 * **Moved sources.** The bnlp POS model link named the deleted `master` branch, and the
   BEmoC and ABSA repositories were renamed. All 33 GitHub repositories in the catalog
   were checked against the GitHub API; these were the only renames. The BanNERD
