@@ -15,7 +15,8 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   again without one.
 - **Years left alone.** For 17 journal papers Crossref's year is one later than ours,
   or two in one case. They look like online-first dates, which Crossref does not
-  record for these papers. Settle them per publisher page before changing any.
+  record for these papers. Settled per publisher page on 2026-12-02: see the field
+  audit below.
 - **`deephateexplainer`** keeps `IEEE DSAA` 2021 while its link is the 2020 preprint.
 
 ## Field audit against source records (2026-12-02)
@@ -49,6 +50,15 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   [bnlp docs](https://github.com/sagorbrur/bnlp/blob/main/docs/README.md). Potrika and
   Vashantor show the paper years 2022 and 2023, as CONTRIBUTING.md asks; the release
   years in the 2026-11-24 table below are 2021 and 2024.
+* **Journal years.** Of the 17 papers above, 11 have an online date in the catalog
+  year on the publisher page or author copy (for example "Available online 16 November
+  2012" for the Das et al. aging speech paper), so they stay. Three moved to the
+  publisher's own year, with no earlier online date stated: Arpita et al. (BEEI,
+  2025-02-01), Hoque et al. (IJAI, 2024-03-01) and Rahman et al. (CMES, published
+  27 January 2025). Garai et al. (IET Image Processing) stays 2019: Crossref records
+  acceptance on 2019-10-02 and a DOI registered on 2019-10-08, but the publisher page
+  refuses automated reads. Dutta et al. and Sen et al. stay too: their Elsevier
+  records carry copyright years 2025 and 2018, matching the catalog.
 * **Papers on other hosts.** The 29 papers without an anthology, arXiv or Crossref
   record were compared with their pages' citation metadata where the page has it. The
   `slr53-p` link pointed at a different Google paper and now uses the SLTU 2018 DOI.
