@@ -354,7 +354,7 @@
 - id: hosain-morol-2025-intrinsic
   title: Intrinsic Linguistic Bias in Formal vs. Informal Bengali Pragmatics with Progressive Context Inflation
   authors: Hosain et al.
-  venue: IJCNLP
+  venue: Findings IJCNLP
   year: 2025
   link: https://aclanthology.org/2025.findings-ijcnlp.21/
   task: llm

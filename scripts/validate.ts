@@ -208,9 +208,16 @@ if (!venuesParsed.success) {
   }
 }
 const venues = venuesParsed.success ? venuesParsed.data : {};
+// An ACL Findings paper must be labelled Findings. Some Findings volumes carry the
+// host conference's booktitle (2025.findings-ijcnlp reads "Proceedings of the 14th
+// IJCNLP ..."), so the anthology id is the reliable mark.
+const findingsLink = /aclanthology\.org\/\d{4}\.findings-/;
 for (const p of papers.items) {
   if (!(p.venue in venues)) {
     fail(papers.where.get(p.id)!, `[${p.id}] venue '${p.venue}' has no tone in data/venues.yaml`);
+  }
+  if (findingsLink.test(p.link) && !p.venue.startsWith('Findings ')) {
+    fail(papers.where.get(p.id)!, `[${p.id}] venue '${p.venue}' is a Findings paper by its anthology id`);
   }
 }
 
