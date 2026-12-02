@@ -33,8 +33,9 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   leaderboard rows. The linked [release](https://huggingface.co/datasets/krarit/b-reaso)
   at revision `903a3f049b3c6bc29a2cf181e8ad2af2881128fd` has 47 subjects and 12,818
   questions, counted from the id lines of the raw files: dev 235, val 1,238 and test
-  11,345. The test files have no answer column. 89 of the 141 files do not parse as
-  clean CSV, 78 of them because quotes inside the text are not escaped. Most questions
+  11,345. The test files have no answer column. A strict CSV reader rejects 90 of the
+  141 files because quotes inside the text are not escaped, and in 78 of them a standard
+  reader splits or merges questions. 11 more files end in empty rows. Most questions
   in `urban_and_rural_planner_test.csv` and `middle_school_history_val.csv` have an
   empty answer option.
 * **Findings IJCNLP.** Three papers from `2025.findings-ijcnlp` were labelled `IJCNLP`
@@ -56,8 +57,8 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   The Samanantar superlative described all 11 languages, not the Bengali pairs.
 * **Confirmed.** The bnlp POS model's NLTR training set is stated in the
   [bnlp docs](https://github.com/sagorbrur/bnlp/blob/main/docs/README.md). Potrika and
-  Vashantor show the paper years 2022 and 2023, as CONTRIBUTING.md asks; the release
-  years in the 2026-11-24 table below are 2021 and 2024.
+  Vashantor show their paper years, 2022 and 2023 (arXiv v1); their Mendeley releases
+  are dated 2021 and 2024, as the 2026-11-24 table below records.
 * **Journal years.** Of the 17 papers above, 11 have an online date in the catalog
   year on the publisher page or author copy (for example "Available online 16 November
   2012" for the Das et al. aging speech paper), so they stay. Three moved to the
@@ -67,17 +68,17 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   acceptance on 2019-10-02 and a DOI registered on 2019-10-08, but the publisher page
   refuses automated reads. Dutta et al. and Sen et al. stay too: their Elsevier
   records carry copyright years 2025 and 2018, matching the catalog.
-* **Papers on other hosts.** The 29 papers without an anthology, arXiv or Crossref
-  record were compared with their pages' citation metadata where the page has it. The
+* **Papers on other hosts.** The 29 papers whose links are not anthology, arXiv or DOI
+  links were compared with their pages' citation metadata where the page has it. The
   `slr53-p` link pointed at a different Google paper and now uses the SLTU 2018 DOI.
   For `chaudhury-etal-2017-bangla-pos-tagging-corpus` the publisher metadata lists Matin
   first, but the article PDF lists Chaudhury first, so the entry is unchanged.
-  The 17 pages without such metadata were read directly: `emotion-p` now names Iqbal
+  The 17 pages without such metadata were checked by hand: `emotion-p` now names Iqbal
   first, as in [Crossref](https://api.crossref.org/works/10.1007/s42979-022-01028-w),
   the dataset's own BibTeX and the
   [author README](https://github.com/avishek-018/BEmoC-Bengali-Emotion-Courpus).
   Three IEEE pages and one dblp page refuse automated reads; the IEEE DOI records
-  name the same document numbers.
+  name the same document numbers, and the dblp entry stays unconfirmed.
 * **Publisher copies gone (open).** `durga-etal-2020-sentiment-bangla-youtube-comments-machine`:
   on 2026-12-02 its JETIR PDF returned 404 to both link check user agents and to a browser,
   while the neighbouring `JETIR2011264.pdf` returned 200. A
@@ -818,7 +819,6 @@ No source consulted states a figure, so these remain as inherited from the proto
 
 | id | field(s) | why |
 | --- | --- | --- |
-| `breaso` | 13,497 questions | HF viewer fails to parse the files; card states no count |
 | `snltr`, `commonvoice` | sizes | hosted off-platform — not machine-checkable |
 
 ### Unit inconsistency in `sizeN`
