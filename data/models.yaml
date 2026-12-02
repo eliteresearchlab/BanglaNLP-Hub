@@ -112,8 +112,8 @@
   name: Bengali POS Tag model
   tasks: [pos]
   arch: CRF
-  link: https://github.com/sagorbrur/bnlp/blob/master/model/bn_pos.pkl
-  verified: 2026-08-07
+  link: https://github.com/sagorbrur/bnlp/blob/main/model/bn_pos.pkl
+  verified: 2026-12-02
   note: Ships with bnlp-toolkit; trained on the NLTR dataset.
 - id: csebuetnlp-mt5-multilingual-xlsum
   name: csebuetnlp/mT5_multilingual_XLSum
