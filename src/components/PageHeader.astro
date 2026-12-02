@@ -4,7 +4,7 @@ interface Props { title: string; bn?: string; description?: string; plate?: bool
 const { title, bn, description, plate = false } = Astro.props;
 ---
 <div class="band">
-  <div class:list={plate && 'page-header-split'}>
+  <div class:list={[plate && 'page-header-split']}>
     <header class="page-header graph">
       <slot name="breadcrumbs" />
       <h1 class="page-title">{title}{bn && !plate && ' '}{bn && !plate && <span class="bn" lang="bn">{bn}</span>}</h1>
