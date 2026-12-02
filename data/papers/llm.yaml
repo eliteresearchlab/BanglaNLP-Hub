@@ -689,7 +689,7 @@
   authors: Diskin et al.
   venue: NeurIPS
   year: 2021
-  link: https://arxiv.org/abs/2106.10207
+  link: https://proceedings.neurips.cc/paper_files/paper/2021/hash/41a60377ba920919939d83326ebee5a1-Abstract.html
   task: llm
   note: Collaboratively trained Bangla ALBERT.
 - id: eyamin-etal-2019-stochastic-lm-autocomplete
