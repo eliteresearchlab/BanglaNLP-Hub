@@ -694,7 +694,7 @@
   link: https://aclanthology.org/P07-2056/
   task: speech
 - id: mandal-etal-2007-epoch-synchronous-non-overlap-add
-  title: Epoch synchronous non-overlap-add (ESNOLA) method-based concatenative speech synthesis system for Bangla.
+  title: Epoch synchronous non-overlap-add (ESNOLA) method-based concatenative speech synthesis system for Bangla
   authors: Mandal et al.
   venue: SSW
   year: 2007

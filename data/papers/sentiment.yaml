@@ -813,7 +813,7 @@
   task: sentiment
 - id: absa-p
   title: Datasets for Aspect-Based Sentiment Analysis in Bangla and Its Baseline Evaluation
-  authors: Rahman & Dey
+  authors: Rahman and Dey
   venue: MDPI Data
   year: 2018
   link: https://www.mdpi.com/2306-5729/3/2/15
