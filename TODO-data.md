@@ -27,6 +27,33 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   [SLTU 2018 paper](https://www.isca-archive.org/sltu_2018/kjartansson18_sltu.pdf) gives
   232,537 recordings, 229 hours and 508 speakers. The hours of the released subset are
   not measured, so `sizeN` keeps the paper's 229 hours.
+* **`breaso`** keeps the paper's 13,497 questions in 50 subjects (Table 1 of the
+  [paper](https://aclanthology.org/2025.findings-emnlp.492.pdf)), the set behind its
+  leaderboard rows. The linked [release](https://huggingface.co/datasets/krarit/b-reaso)
+  at revision `903a3f049b3c6bc29a2cf181e8ad2af2881128fd` has 47 subjects and 12,817
+  questions: dev 235, val 1,238 and test 11,344. Test answers are withheld, several
+  files break CSV quoting, and `art_studies_test.csv` skips id 275.
+* **Findings IJCNLP.** Three papers from `2025.findings-ijcnlp` were labelled `IJCNLP`
+  because that volume's booktitle names the host conference. Their anthology pages say
+  Findings. `promote.ts` now reads the volume from the anthology id, and `validate`
+  fails on an anthology Findings link without a Findings venue.
+* **Moved sources.** The bnlp POS model link named the deleted `master` branch, and the
+  BEmoC and ABSA repositories were renamed. All 33 GitHub repositories in the catalog
+  were checked against the GitHub API; these were the only renames. The BanNERD
+  repository returns 404 and is handled separately.
+* **Claims without a source.** `banglishbert` was called code mixed; its card says it
+  was pretrained on Bengali and English corpora. B-NER was called the largest gold
+  standard NER corpus, but BanNERD in this catalog has 85,175 sentences to its 22,144.
+  The Samanantar superlative described all 11 languages, not the Bengali pairs.
+* **Confirmed.** The bnlp POS model's NLTR training set is stated in the
+  [bnlp docs](https://github.com/sagorbrur/bnlp/blob/main/docs/README.md). Potrika and
+  Vashantor show the paper years 2022 and 2023, as CONTRIBUTING.md asks; the release
+  years in the 2026-11-24 table below are 2021 and 2024.
+* **Papers on other hosts.** The 29 papers without an anthology, arXiv or Crossref
+  record were compared with their pages' citation metadata where the page has it. The
+  `slr53-p` link pointed at a different Google paper and now uses the SLTU 2018 DOI.
+  For `chaudhury-etal-2017-bangla-pos-tagging-corpus` the publisher metadata lists Matin
+  first, but the article PDF lists Chaudhury first, so the entry is unchanged.
 
 ## Dataset release provenance (2026-10-23)
 
