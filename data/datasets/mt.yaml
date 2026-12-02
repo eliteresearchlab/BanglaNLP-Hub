@@ -94,8 +94,8 @@
   year: 2022
   source: Samanantar (TACL 2022)
   link: https://indicnlp.ai4bharat.org/samanantar/
-  verified: 2026-11-24
-  desc: Largest publicly available bn–en parallel collection.
+  verified: 2026-12-02
+  desc: Bengali and English pairs from the Samanantar collection for 11 Indic languages.
   bibtex: |-
     @article{ramesh-etal-2022-samanantar,
         title = "Samanantar: The Largest Publicly Available Parallel Corpora Collection for 11 {I}ndic Languages",

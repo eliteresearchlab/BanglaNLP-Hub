@@ -65,7 +65,7 @@
   task: sentiment
   size: 5,038 comments
   sizeN: 5038
-  license: Research only
+  license: CC0
   year: 2018
   source: Aspect-based sentiment (cricket, restaurant)
   link: https://github.com/atik-05/Bangla_ABSA_Datasets

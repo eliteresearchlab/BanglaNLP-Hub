@@ -20,8 +20,8 @@
   arch: ELECTRA
   params: 110M
   link: https://huggingface.co/csebuetnlp/banglishbert
-  verified: 2026-05-11
-  note: Code-mixed Bangla-English encoder.
+  verified: 2026-12-02
+  note: Bilingual encoder pretrained on Bangla and English text.
 - id: sagorsarker-bangla-bert-base
   name: sagorsarker/bangla-bert-base
   tasks: [llm]
