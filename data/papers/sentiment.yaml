@@ -665,7 +665,7 @@
   task: sentiment
 - id: emotion-p
   title: "BEmoC: A Corpus for Identifying Emotion in Bengali Texts"
-  authors: Das et al.
+  authors: Iqbal et al.
   venue: SN Computer Science
   year: 2022
   link: https://link.springer.com/article/10.1007/s42979-022-01028-w

@@ -64,6 +64,21 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   `slr53-p` link pointed at a different Google paper and now uses the SLTU 2018 DOI.
   For `chaudhury-etal-2017-bangla-pos-tagging-corpus` the publisher metadata lists Matin
   first, but the article PDF lists Chaudhury first, so the entry is unchanged.
+  The 17 pages without such metadata were read directly: `emotion-p` now names Iqbal
+  first, as in [Crossref](https://api.crossref.org/works/10.1007/s42979-022-01028-w),
+  the dataset's own BibTeX and the
+  [author README](https://github.com/avishek-018/BEmoC-Bengali-Emotion-Courpus).
+  Three IEEE pages and one dblp page refuse automated reads; the IEEE DOI records
+  name the same document numbers.
+* **Publisher copies gone (open).** `durga-etal-2020-sentiment-bangla-youtube-comments-machine`:
+  on 2026-12-02 its JETIR PDF returned 404 to both link check user agents and to a browser,
+  while the neighbouring `JETIR2011264.pdf` returned 200. A
+  [2026-04-25 archive copy](http://web.archive.org/web/20260425142714/https://www.jetir.org/papers/JETIR2011265.pdf)
+  exists. A single missing PDF can mean a withdrawn paper, so whether to relink or
+  remove it is a maintainer decision. `sikder-etal-2019-bengali-summarization-grammatical`:
+  the IJSTR PDF redirects to a site maintenance page; an
+  [archive copy](http://web.archive.org/web/20260423055451/https://www.ijstr.org/final-print/june2019/Automatic-Text-Summarization-For-Bengali-Language-Including-Grammatical-Analysis.pdf)
+  exists. Recheck both before changing either entry.
 
 ## Dataset release provenance (2026-10-23)
 
