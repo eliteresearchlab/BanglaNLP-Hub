@@ -104,15 +104,10 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
     Khan gives Khan. In the same way `absa-p` keeps Dey: Crossref and MDPI record Kumar
     Dey, while the second author's [ORCID record](https://orcid.org/0000-0002-2089-9557),
     which lists this paper, gives Dey.
-* **Publisher copies gone (open).** `durga-etal-2020-sentiment-bangla-youtube-comments-machine`:
-  on 2026-12-02 its JETIR PDF returned 404 to both link check user agents and to a browser,
-  while the neighbouring `JETIR2011264.pdf` returned 200. A
-  [2026-04-25 archive copy](http://web.archive.org/web/20260425142714/https://www.jetir.org/papers/JETIR2011265.pdf)
-  exists. A single missing PDF can mean a withdrawn paper, so whether to relink or
-  remove it is a maintainer decision. `sikder-etal-2019-bengali-summarization-grammatical`:
-  the IJSTR PDF redirects to a blank page on the IJSTR site; an
-  [archive copy](http://web.archive.org/web/20260423055451/https://www.ijstr.org/final-print/june2019/Automatic-Text-Summarization-For-Bengali-Language-Including-Grammatical-Analysis.pdf)
-  exists. Recheck both before changing either entry.
+* **Archived publisher PDFs.** The catalog links to the archived publisher copies of
+  [Durga et al. (2020)](https://web.archive.org/web/20260425142714id_/https://www.jetir.org/papers/JETIR2011265.pdf)
+  and [Sikder et al. (2019)](https://web.archive.org/web/20260423055451id_/https://www.ijstr.org/final-print/june2019/Automatic-Text-Summarization-For-Bengali-Language-Including-Grammatical-Analysis.pdf).
+  The original JETIR URL returned 404 and the IJSTR URL redirected to a blank page.
 
 ## Dataset release provenance (2026-10-23)
 
