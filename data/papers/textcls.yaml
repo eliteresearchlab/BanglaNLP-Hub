@@ -574,3 +574,10 @@
   year: 2009
   link: https://aclanthology.org/W09-3411/
   task: textcls
+- id: arxiv-2607-12336
+  title: "Evaluating Health Misinformation in Low-Resource Languages: Integrating Small Language Models with a Culturally-Sensitive Responsible NLP Framework (Bangla as a Case Study)"
+  authors: Farid et al.
+  venue: arXiv
+  year: 2026
+  link: http://arxiv.org/abs/2607.12336
+  task: textcls
