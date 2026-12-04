@@ -104,10 +104,10 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
     Khan gives Khan. In the same way `absa-p` keeps Dey: Crossref and MDPI record Kumar
     Dey, while the second author's [ORCID record](https://orcid.org/0000-0002-2089-9557),
     which lists this paper, gives Dey.
-* **Archived publisher PDFs.** The catalog links to the archived publisher copies of
-  [Durga et al. (2020)](https://web.archive.org/web/20260425142714id_/https://www.jetir.org/papers/JETIR2011265.pdf)
-  and [Sikder et al. (2019)](https://web.archive.org/web/20260423055451id_/https://www.ijstr.org/final-print/june2019/Automatic-Text-Summarization-For-Bengali-Language-Including-Grammatical-Analysis.pdf).
-  The original JETIR URL returned 404 and the IJSTR URL redirected to a blank page.
+* **Archived publisher PDF.** The catalog links to the archived publisher copy of
+  [Sikder et al. (2019)](https://web.archive.org/web/20260423055451id_/https://www.ijstr.org/final-print/june2019/Automatic-Text-Summarization-For-Bengali-Language-Including-Grammatical-Analysis.pdf),
+  because the IJSTR URL redirected to a blank page. Durga et al. (2020) keeps its JETIR
+  URL: the publisher PDF answers again (checked 2026-12-03) and matches the archived copy.
 
 ## Dataset release provenance (2026-10-23)
 
