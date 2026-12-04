@@ -23,6 +23,7 @@ import { specific } from './task-rules.ts';
 
 const patterns = {
   findings: /^Findings of the Association for Computational Linguistics:?\s*(ACL|EMNLP|NAACL|EACL|IJCNLP)?/i,
+  findingsUrl: /aclanthology\.org\/\d{4}\.findings-([a-z]+)\./i,
   blp: /Workshop on Bangla Language Processing/i,
   blpEdition: /\(BLP-(\d{4})\)/,
   trailingYear: /[\s-]*\d{4}\s*$/,
@@ -229,7 +230,7 @@ function authorLabel(raw: string | undefined): string | undefined {
  * colour in data/venues.yaml; everything else falls back to its own acronym
  * (which the anthology usually brace-protects) and renders gray.
  */
-function normalizeVenue(bookRaw: string | undefined, key: string): string | undefined {
+function normalizeVenue(bookRaw: string | undefined, key: string, url = ''): string | undefined {
   if (!bookRaw) return undefined;
   const b = debrace(bookRaw);
   const findings = patterns.findings.exec(b);
@@ -238,6 +239,11 @@ function normalizeVenue(bookRaw: string | undefined, key: string): string | unde
     if (host) return `Findings ${host}`;
     return 'Findings ACL';
   }
+  // Some Findings volumes carry the host conference's booktitle instead
+  // (2025.findings-ijcnlp reads "Proceedings of the 14th International Joint
+  // Conference ..."), so the anthology id decides when the booktitle does not.
+  const findingsUrl = patterns.findingsUrl.exec(url);
+  if (findingsUrl) return `Findings ${findingsUrl[1].toUpperCase()}`;
   // BLP moves between host conferences — 2023 at EMNLP, 2025 at IJCNLP-AACL —
   // so the host cannot be inferred from the booktitle wording alone. Claiming
   // the wrong one is a metadata error no link check can catch, so only label a
@@ -356,7 +362,7 @@ for (const raw of bib.split(patterns.bibEntry)) {
     key,
     title: displayTitle(titleRaw),
     authors: authorLabel(field(raw, 'author')) ?? '',
-    venue: normalizeVenue(field(raw, 'booktitle') ?? field(raw, 'journal'), key) ?? '',
+    venue: normalizeVenue(field(raw, 'booktitle') ?? field(raw, 'journal'), key, url) ?? '',
     year,
     link: url,
   });

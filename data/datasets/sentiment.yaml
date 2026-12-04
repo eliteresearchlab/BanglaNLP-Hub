@@ -37,8 +37,8 @@
   license: Research only
   year: 2022
   source: Emotion classification corpus
-  link: https://github.com/avishek-018/BEmoC
-  verified: 2026-07-19
+  link: https://github.com/avishek-018/BEmoC-Bengali-Emotion-Courpus
+  verified: 2026-12-02
   desc: Six-class emotion corpus (anger, disgust, fear, joy, sadness, surprise).
   bibtex: |-
     @Article{Iqbal2022,
@@ -65,11 +65,11 @@
   task: sentiment
   size: 5,038 comments
   sizeN: 5038
-  license: Research only
+  license: CC0
   year: 2018
   source: Aspect-based sentiment (cricket, restaurant)
-  link: https://github.com/AtikRahman/Bangla_ABSA_Datasets
-  verified: 2026-04-02
+  link: https://github.com/atik-05/Bangla_ABSA_Datasets
+  verified: 2026-12-02
   desc: Aspect-based sentiment in two domains.
   bibtex: |-
     @article{Rahman_2018, title={Datasets for Aspect-Based Sentiment Analysis in Bangla and Its Baseline Evaluation}, volume={3}, ISSN={2306-5729}, url={http://dx.doi.org/10.3390/data3020015}, DOI={10.3390/data3020015}, number={2}, journal={Data}, publisher={MDPI AG}, author={Rahman, Md. Atikur and Kumar Dey, Emon}, year={2018}, month=May, pages={15} }

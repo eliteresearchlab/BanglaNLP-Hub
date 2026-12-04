@@ -191,7 +191,7 @@
 - id: alam-etal-2025-cmban
   title: "CMBan: Cartoon-Driven Meme Contextual Classification Dataset for Bangla"
   authors: Alam et al.
-  venue: IJCNLP
+  venue: Findings IJCNLP
   year: 2025
   link: https://aclanthology.org/2025.findings-ijcnlp.135/
   task: textcls

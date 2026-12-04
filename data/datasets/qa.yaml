@@ -1,13 +1,13 @@
 - id: squadbn
   name: SQuAD_bn
   task: qa
-  size: 132,777 QA pairs
-  sizeN: 132777
+  size: 123,123 QA pairs; paper reports 132,777
+  sizeN: 123123
   license: CC BY-NC-SA 4.0
-  year: 2021
+  year: 2022
   source: BanglaBERT benchmarks
   link: https://huggingface.co/datasets/csebuetnlp/squad_bn
-  verified: 2026-11-24
+  verified: 2026-12-02
   desc: SQuAD 2.0 machine translated and filtered for training, with Bengali TyDi QA questions for validation and test.
   bibtex: |-
     @inproceedings{bhattacharjee-etal-2022-banglabert,
