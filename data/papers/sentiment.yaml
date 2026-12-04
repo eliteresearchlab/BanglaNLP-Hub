@@ -802,8 +802,7 @@
   authors: Durga et al.
   venue: Journal of Emerging Technologies and Innovative Research
   year: 2020
-  link: https://web.archive.org/web/20240426194038/https://www.jetir.org/papers/JETIR2011265.pdf
-  note: JETIR no longer serves this paper. The link is an archived copy from April 2024.
+  link: https://www.jetir.org/papers/JETIR2011265.pdf
   task: sentiment
 - id: billah-etal-2019-depression-detection-bangla-facebook-status
   title: Depression Detection from Bangla Facebook Status using Machine Learning Approach

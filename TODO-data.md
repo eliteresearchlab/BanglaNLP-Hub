@@ -5,16 +5,10 @@ Contributions welcome — see CONTRIBUTING.md.
 
 ## Paper links changed at the publisher (2026-11-30)
 
-- **JETIR removed a paper.** The nightly link check found `https://www.jetir.org/papers/JETIR2011265.pdf`
-  (404) for `durga-etal-2020-sentiment-bangla-youtube-comments-machine`. JETIR's own
-  page for the paper, `view?paper=JETIR2011265`, also reports it as not found, while
-  the neighbouring paper JETIR2011264 still loads. The [Wayback Machine copy](https://web.archive.org/web/20240426194038/https://www.jetir.org/papers/JETIR2011265.pdf)
-  from 2024-04-26 has the catalog's title, venue (November 2020, volume 7, issue 11),
-  and first author, V. L. Durga, and matches the 2021-08-11 capture. The entry now
-  links to that copy with a note. JETIR gives no reason for the removal.
 - **IJANA's DOI resolves, but not to the paper.** `https://doi.org/10.35444/ijana.2021.12611`
   was in `KNOWN_UNREACHABLE` because the publisher served plain HTTP on port 443 (#103).
-  It now answers over HTTPS, but its registered target, `download12-6-11.php?file=V12I6-11.pdf`,
+  It answers over HTTPS from some networks but still serves plain HTTP on 443 from others,
+  and its registered target, `download12-6-11.php?file=V12I6-11.pdf`,
   returns only the site's page shell, also in a browser. The publisher's own PDF at
   `https://www.ijana.in/papers/V12I6-11.pdf` is the paper: its first page gives the
   catalog's title, both Crossref authors (Mubassira, Das), and volume 12, issue 6,
