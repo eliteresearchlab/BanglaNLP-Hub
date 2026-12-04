@@ -3,6 +3,18 @@
 Known gaps, deliberately left empty rather than filled with invented values.
 Contributions welcome — see CONTRIBUTING.md.
 
+## Paper links changed at the publisher (2026-11-30)
+
+- **IJANA's DOI resolves, but not to the paper.** `https://doi.org/10.35444/ijana.2021.12611`
+  was in `KNOWN_UNREACHABLE` because the publisher served plain HTTP on port 443 (#103).
+  It answers over HTTPS from some networks but still serves plain HTTP on 443 from others,
+  and its registered target, `download12-6-11.php?file=V12I6-11.pdf`,
+  returns only the site's page shell, also in a browser. The publisher's own PDF at
+  `https://www.ijana.in/papers/V12I6-11.pdf` is the paper: its first page gives the
+  catalog's title, both Crossref authors (Mubassira, Das), and volume 12, issue 6,
+  pages 4800 to 4808. `mubassira-etal-2021-bangla-articulation-identification` now links
+  to that PDF, and the `KNOWN_UNREACHABLE` entry is removed.
+
 ## Paper record audit (2026-11-24)
 
 Compared 792 of the 821 papers with their own source record: the ACL Anthology bib,
@@ -531,7 +543,7 @@ or link is now present in the published catalog.
 
 ## Model catalog audit
 
-The catalog has **20 unique model artifacts** with **26 task associations**. Models
+The catalog has **22 unique model artifacts** with **28 task associations**. Models
 are stored once in `data/models.yaml`; `tasks` records every relevant catalog task.
 Six duplicate task-specific records were collapsed without changing their links or
 task-page coverage. `stage` is present only when the model card establishes whether
