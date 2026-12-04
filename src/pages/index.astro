@@ -16,8 +16,10 @@ const alphabet = [...'অআইঈউঊঋএঐওঔকখগঘঙচছজ�
   <main class="page home">
     <div class="band">
       <section class="hero graph">
-        <div class="letters letters-start bn" lang="bn" aria-hidden="true">{alphabet.slice(0, 23).map((letter) => <span>{letter}</span>)}</div>
-        <div class="letters letters-end bn" lang="bn" aria-hidden="true">{alphabet.slice(23).map((letter) => <span class:list={letter === 'ব' && 'is-mark'}>{letter}</span>)}</div>
+        <div class="letters-frame" aria-hidden="true">
+          <div class="letters letters-start bn" lang="bn">{alphabet.slice(0, 23).map((letter) => <span>{letter}</span>)}</div>
+          <div class="letters letters-end bn" lang="bn">{alphabet.slice(23).map((letter) => <span class:list={[letter === 'ব' && 'is-mark']}>{letter}</span>)}</div>
+        </div>
         <div class="hero-inner">
           <h1><span>{countLabel(stats.papers, 'paper')},</span>{' '}<span>{countLabel(stats.datasets, 'dataset')},</span>{' '}<span>{countLabel(stats.models, 'model')}.</span></h1>
           <p class="hero-description">One open catalog of Bangla language research, every entry linked to its source.</p>

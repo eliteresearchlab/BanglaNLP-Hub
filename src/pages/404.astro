@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Search from '../components/Search.astro';
+import { tasks, tools, stats, countLabel } from '../lib/data.ts';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const sections = [
+  { name: 'Tasks', href: '/tasks', count: countLabel(tasks.length, 'task') },
+  { name: 'Datasets', href: '/datasets', count: countLabel(stats.datasets, 'dataset') },
+  { name: 'Papers', href: '/papers', count: countLabel(stats.papers, 'paper') },
+  { name: 'Tools', href: '/tools', count: countLabel(tools.length, 'tool') },
+];
+---
+<Base title="Page not found — BanglaNLP Hub" noindex>
+  <main class="page">
+    <div class="band">
+      <section class="hero graph">
+        <div class="hero-inner">
+          <h1>Page not found.</h1>
+          <p class="hero-description">Nothing in the catalog is published at this address.</p>
+          <p class="hero-bangla bn" lang="bn">পৃষ্ঠাটি পাওয়া যায়নি।</p>
+          <Search variant="hero" id="not-found-search" />
+        </div>
+      </section>
+    </div>
+    <section class="section">
+      <div class="band"><div class="bar"><h2 class="bar-title">Browse</h2></div></div>
+      <div class="cells">
+        {sections.map((section) => <article class="cell">
+          <h3 class="cell-name"><a class="card-link" href={base + section.href}>{section.name}</a></h3>
+          <p class="muted">{section.count}</p>
+        </article>)}
+      </div>
+    </section>
+  </main>
+</Base>
