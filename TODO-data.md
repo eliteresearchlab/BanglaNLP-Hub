@@ -33,8 +33,99 @@ the arXiv API, or Crossref by DOI. The other 29 link to hosts without such a rec
   again without one.
 - **Years left alone.** For 17 journal papers Crossref's year is one later than ours,
   or two in one case. They look like online-first dates, which Crossref does not
-  record for these papers. Settle them per publisher page before changing any.
+  record for these papers. Settled per publisher page on 2026-12-02: see the field
+  audit below.
 - **`deephateexplainer`** keeps `IEEE DSAA` 2021 while its link is the 2020 preprint.
+
+## Field audit against source records (2026-12-02)
+
+* **`openslr53`** now shows 218,703 utterances, the line count of the release's own
+  [`utt_spk_text.tsv`](https://openslr.org/resources/53/utt_spk_text.tsv) (508 speakers,
+  SHA256 `6386bbe83cd5f243c17ba3c5caffb2df0a6ffd19d341df844a603c8daa837c49`). The
+  [OpenSLR summary](https://openslr.org/53/) says about 196K, and Table 1 of the
+  [SLTU 2018 paper](https://www.isca-archive.org/sltu_2018/kjartansson18_sltu.pdf) gives
+  232,537 recordings, 229 hours and 508 speakers. The hours of the released subset are
+  not measured, so `sizeN` keeps the paper's 229 hours.
+* **`breaso`** keeps the paper's 13,497 questions in 50 subjects (Table 1 of the
+  [paper](https://aclanthology.org/2025.findings-emnlp.492.pdf)), the set behind its
+  leaderboard rows. The linked [release](https://huggingface.co/datasets/krarit/b-reaso)
+  at revision `903a3f049b3c6bc29a2cf181e8ad2af2881128fd` has 47 subjects and 12,818
+  questions, counted from the id lines of the raw files: dev 235, val 1,238 and test
+  11,345. The test files have no answer column. A strict CSV reader rejects 90 of the
+  141 files because quotes inside the text are not escaped, and in 78 of them a standard
+  reader splits or merges questions. 11 more files end in empty rows. The missing
+  subjects are Bangladesh History, Bengali Language and Literature and High School
+  Bengali, with 240, 237 and 202 questions in Table 11 of the paper: 679 in all, the
+  whole gap between 13,497 and 12,818. Most questions
+  in `urban_and_rural_planner_test.csv` and `middle_school_history_val.csv` have an
+  empty answer option.
+* **Findings IJCNLP.** Three papers from `2025.findings-ijcnlp` were labelled `IJCNLP`
+  because that volume's booktitle names the host conference. Their anthology pages say
+  Findings. `promote.ts` now reads the volume from the anthology id, and `validate`
+  fails on an anthology Findings link without a Findings venue.
+* **Withdrawn paper.** `oodspeech-p` was labelled `Interspeech`. Its DOI
+  `10.21437/Interspeech.2023-2585` still has a Crossref record, but it resolves to a 404 on
+  the ISCA archive, and the Interspeech 2023 index no longer lists the paper. The first
+  author's CV says it was withdrawn from the proceedings. The entry now names the arXiv
+  preprint it links to and records the withdrawal in its note.
+* **Moved sources.** The bnlp POS model link named the deleted `master` branch, and the
+  BEmoC and ABSA repositories were renamed. All 33 GitHub repositories in the catalog
+  were checked against the GitHub API; these were the only renames. The BanNERD
+  repository returns 404 and is handled separately.
+* **Claims without a source.** `banglishbert` was called code mixed; its card says it
+  was pretrained on Bengali and English corpora. B-NER was called the largest gold
+  standard NER corpus, but BanNERD in this catalog has 85,175 sentences to its 22,144.
+  The Samanantar superlative described all 11 languages, not the Bengali pairs.
+* **Confirmed.** The bnlp POS model's NLTR training set is stated in the
+  [bnlp docs](https://github.com/sagorbrur/bnlp/blob/main/docs/README.md). Potrika and
+  Vashantor show their paper years, 2022 and 2023 (arXiv v1); their Mendeley releases
+  are dated 2021 and 2024, as the 2026-11-24 table below records.
+* **Journal years.** Of the 17 papers above, 11 have an online date in the catalog
+  year on the publisher page or author copy (for example "Available online 16 November
+  2012" for the Das et al. aging speech paper), so they stay. Three moved to the
+  publisher's own year, with no earlier online date stated: Arpita et al. (BEEI,
+  2025-02-01), Hoque et al. (IJAI, 2024-03-01) and Rahman et al. (CMES, published
+  27 January 2025). Garai et al. (IET Image Processing) stays 2019: Crossref records
+  acceptance on 2019-10-02 and a DOI registered on 2019-10-08, but the publisher page
+  refuses automated reads. Dutta et al. and Sen et al. stay too: their Elsevier
+  records carry copyright years 2025 and 2018, matching the catalog.
+* **Papers on other hosts.** The 29 papers whose links are not anthology, arXiv or DOI
+  links were compared with their pages' citation metadata where the page has it. The
+  `slr53-p` link pointed at a different Google paper and now uses the SLTU 2018 DOI.
+  For `chaudhury-etal-2017-bangla-pos-tagging-corpus` the publisher metadata lists Matin
+  first, but the article PDF lists Chaudhury first, so the entry is unchanged.
+  The 17 pages without such metadata were checked by hand: `emotion-p` now names Iqbal
+  first, as in [Crossref](https://api.crossref.org/works/10.1007/s42979-022-01028-w),
+  the dataset's own BibTeX and the
+  [author README](https://github.com/avishek-018/BEmoC-Bengali-Emotion-Courpus).
+  Three IEEE pages and one dblp page refuse automated reads; the IEEE DOI records
+  name the same document numbers, and the dblp entry stays unconfirmed.
+* **Random sample.** A seeded random sample of 79 entries this audit had not changed
+  (346 fields) found 10 wrong fields in 6 entries. `breaso` is the one above. The others,
+  checked against the linked files:
+  * `squadbn` has 123,123 QA pairs in its release (train 118,117, validation 2,502,
+    test 2,504). The 132,777 came from Table 1 of the paper, which gives 127,771 training
+    records. Its year is now 2022: the translated set first appears in v3 of
+    [arXiv 2101.00204](https://arxiv.org/abs/2101.00204v3) (13 April 2022), the release
+    was first committed on 2022-04-11, and the paper is in Findings of NAACL 2022.
+  * `banfakenews2` has 60,544 rows in Kaggle version 1 (train 42,380, validation 9,082,
+    test 9,082), with labels 0 to 3. The paper reports 60,000 articles, 47,000 authentic
+    and 13,000 fake, so the description now attributes those numbers to the paper.
+  * `banglawriting` no longer lists 32,787 characters. The paper calls it the total, but
+    the 21,234 word labels hold 94,805 code points; 32,787 is the sum over the 5,470
+    distinct words.
+  * `mijanur-etal-2012-continuous-bangla-speech-segmentation-short` now names Rahman, as
+    the [paper's byline](https://thesai.org/Downloads/Volume3No11/Paper_21-Continuous_Bangla_Speech_Segmentation_using_Short-term_Speech_Features_Extraction_Approaches.pdf)
+    gives "Md. Mijanur Rahman"; Crossref records the family name as Mijanur.
+  * `khan-etal-2018-creation-connected-word-speech-corpus` stays `Khan et al.` Crossref
+    records the family name as Farukuzzaman Khan, but an ORCID record for Md Farukuzzaman
+    Khan gives Khan. In the same way `absa-p` keeps Dey: Crossref and MDPI record Kumar
+    Dey, while the second author's [ORCID record](https://orcid.org/0000-0002-2089-9557),
+    which lists this paper, gives Dey.
+* **Archived publisher PDF.** The catalog links to the archived publisher copy of
+  [Sikder et al. (2019)](https://web.archive.org/web/20260423055451id_/https://www.ijstr.org/final-print/june2019/Automatic-Text-Summarization-For-Bengali-Language-Including-Grammatical-Analysis.pdf),
+  because the IJSTR URL redirected to a blank page. Durga et al. (2020) keeps its JETIR
+  URL: the publisher PDF answers again (checked 2026-12-03) and matches the archived copy.
 
 ## Dataset release provenance (2026-10-23)
 
@@ -102,6 +193,36 @@ is a maintainer decision.
 ## IndicTrans2 model artifacts (2026-10-23)
 
 The pinned [Indic to English model API](https://huggingface.co/api/models/ai4bharat/indictrans2-indic-en-1B/revision/ac3daf0ecd37be3b6957764a9179ab2b07fa9d6a) and [English to Indic model API](https://huggingface.co/api/models/ai4bharat/indictrans2-en-indic-1B/revision/89cd0007fd7b9e0693a2fd4404d187e07dac79fd) report MIT, automatic gated access, `ben_Beng` language support, and architecture `IndicTransForConditionalGeneration`. The [official project](https://github.com/AI4Bharat/IndicTrans2/blob/4f08e39cc6bf13cd62e2445dc725f22bff1a9219/README.md#multilingual-translation-models) identifies both artifacts as base benchmarking models and lists their translation directions. The catalog leaves `stage` unset because the cards do not establish it.
+
+## Inbox triage of ACL and arXiv candidates (2026-11-30)
+
+The inbox held 72 ACL and arXiv candidates. Each abstract was read on the ACL
+Anthology page, in the PDF, or through the arXiv API before any decision.
+
+- **Filed (5).** `guo-etal-2023-pipeline` under `ocr` (its abstract frames the
+  work as Bangla OCR), `sinha-etal-2016-effect` under `readab` (sentence
+  complexity and comprehension), `arxiv-2607-22859` (PatiGonit22K, math word
+  problems) and `arxiv-2608-02941` (an audit of LLM safety on Bangla derogatory
+  speech) under `llm`, and `arxiv-2607-12336` (health misinformation detection)
+  under `textcls`. Fields come from the anthology BibTeX and the arXiv API.
+  Crossref lists no published version of the three preprints.
+- **Removed (17).** 16 were already in the catalog by the same link. I11-1067 is
+  not about Bangla: "BN" in its title means Bayesian network, and the paper never
+  mentions Bangla or Bengali. It entered through the `bn-` term in the ACL title
+  filter of `discover.ts`, which matched no other candidate or published paper and
+  is now removed.
+- **Not filed by promote.** `classify()` would have filed `arxiv-2608-02941`
+  under `speech` from "Derogatory Speech" and I11-1067 under `dialogue`. The
+  hate rule now also matches "derogatory" and "slur".
+- **Left in the inbox (50).** 22 arXiv candidates whose titles are not about
+  Bangla. 28 that no catalog task fits: wordnets and lexicons (BanglaNet, WordNet
+  enrichment, DiMLex-Bangla, semantic lexicons and similarity, a universal lexicon,
+  multiword expressions, noun compounds), word embeddings and analogies, code-mixing
+  studies and language identification, search (Anwesha), knowledge graphs
+  (BanglaAutoKG), event detection, claim spans, answer grading, a generic
+  fine-tuning method (LP-FT-LoRA), CoCNN, an input method, a dyslexia tool,
+  visual word recognition, corpora (VACASPATI, BLAD, Oral to Web), a lexical
+  history study, and a trauma screening tool. A new task would be needed first.
 
 ## ACL Anthology additions (2026-11-24)
 
@@ -629,7 +750,7 @@ BTTC cites a dataset release; the other 27 entries cite papers.
 | `banglameder` | [Crossref](https://api.crossref.org/works/10.1016/j.dib.2026.112705/transform/application/x-bibtex) | The [publisher article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC13054271/) matches 2,980 texts and six entity types in [Mendeley v2](https://data.mendeley.com/datasets/jt4gywvwtj/2). It cites v1 and discusses translated supplementary files, but does not certify v2 metadata. This is the dataset descriptor, not the separate PLOS Multi-BERT paper; publication year 2026 does not replace release year 2025. |
 | `squadbn` | [ACL](https://aclanthology.org/2022.findings-naacl.98.bib) | The [HF card](https://huggingface.co/datasets/csebuetnlp/squad_bn) requests BanglaBERT; the [official repository](https://github.com/csebuetnlp/banglabert) requests the published 2022 version for its datasets. Retained all eight final authors rather than seven in the older preprint. The card describes filtered SQuAD 2.0 training data and TyDi QA validation/test, so the catalog description needs separate review; release year 2021 is unchanged. |
 | `bemoc` | [Springer](https://citation-needed.springer.com/v2/references/10.1007/s42979-022-01028-w?format=bibtex&flavour=citation) | The [author repository](https://github.com/avishek-018/BEmoC) names this corpus paper; the export abstract describes 7,000 texts and six emotions. Retained complete names and article number 135 from the 2022 publisher export. |
-| `absa` | [DOI export](https://doi.org/10.3390/data3020015) | The [MDPI descriptor](https://www.mdpi.com/2306-5729/3/2/15) introduces the cricket and restaurant datasets and links the [catalog repository](https://github.com/AtikRahman/Bangla_ABSA_Datasets), now redirecting to `atik-05/Bangla_ABSA_Datasets`. Not BABSA or BAN-ABSA. Its dataset license is CC0, unlike catalog `Research only`; review separately. |
+| `absa` | [DOI export](https://doi.org/10.3390/data3020015) | The [MDPI descriptor](https://www.mdpi.com/2306-5729/3/2/15) introduces the cricket and restaurant datasets and links the [catalog repository](https://github.com/AtikRahman/Bangla_ABSA_Datasets), now redirecting to `atik-05/Bangla_ABSA_Datasets`. Not BABSA or BAN-ABSA. Its "Dataset License: CC0" line is now the catalog license (2026-12-02). |
 | `motamot` | [DOI export](https://doi.org/10.1109/TENSYMP61132.2024.10752197) | The [author repository](https://github.com/mukaffi28/bengali-political-sentiment-analysis) names Motamot, reports splits of 5,647/706/705, and cites this DOI. Published TENSYMP 2024 citation preferred over arXiv 2407.19528. |
 | `babsa` | [DOI export](https://doi.org/10.1016/j.dib.2026.112604) | The [publisher article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12962122/) identifies [Mendeley v1](https://data.mendeley.com/datasets/j7yb2sv263/1), 15,860 instances and 21 domains. Release December 8, 2025; article online February 16, 2026, April issue. The registry export supersedes a publisher HTTP 403; citation year does not replace release year. |
 | `banglasarc3` | [DOI export](https://doi.org/10.1016/j.dib.2025.111953) | The [publisher article in PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12396290/) identifies [Mendeley v1](https://data.mendeley.com/datasets/7tn76wdhsr/1), 12,089 comments and matching label counts. Release February 24, 2025; article online August 6, October issue. Not BanglaSarc or BanglaSarc-2. |
@@ -727,7 +848,6 @@ this pending list; its HF card's `unknown` metadata is documented above.
 | `megaverse` | Mixed | repo LICENSE is MIT |
 | `bnmmlu` | CC BY-SA 4.0 | LICENSE file text says CC BY-SA 4.0; GitHub reports NOASSERTION — ours is probably right |
 | `bemoc` | Research only | repo declares no LICENSE |
-| `absa` | Research only | repo declares no LICENSE |
 | `bard` | Research only | repo declares no LICENSE |
 | `snltr` | Research only | hosted at nltr.org — not machine-checkable |
 | `commonvoice` | CC0 | hosted at commonvoice.mozilla.org — not machine-checkable |
@@ -767,8 +887,6 @@ No source consulted states a figure, so these remain as inherited from the proto
 
 | id | field(s) | why |
 | --- | --- | --- |
-| `breaso` | 13,497 questions | HF viewer fails to parse the files; card states no count |
-| `openslr53` | 229 hrs | the page states ~196K utterances and no hours |
 | `snltr`, `commonvoice` | sizes | hosted off-platform — not machine-checkable |
 
 ### Unit inconsistency in `sizeN`

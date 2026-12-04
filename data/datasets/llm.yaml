@@ -98,7 +98,11 @@
   source: B-REASO (Findings EMNLP 2025)
   link: https://huggingface.co/datasets/krarit/b-reaso
   verified: 2026-07-19
-  desc: Bengali multiple-choice evaluation suite over 50 subjects at four difficulty levels, plus the harder B-REASO HEAVY subset.
+  desc: >-
+    The paper reports 13,497 Bengali multiple-choice questions across 50 subjects at four difficulty levels,
+    plus the harder B-REASO HEAVY subset. The krarit/b-reaso release contains 47 subjects and 12,818
+    questions counted from ID lines (235 dev, 1,238 val, 11,345 test). It omits Bangladesh History, Bengali
+    Language and Literature, and High School Bengali.
   bibtex: |-
     @inproceedings{hosain-morol-2025-b,
       title = {{B}-{REASO}: A Multi-Level Multi-Faceted {B}engali Evaluation Suite for Foundation Models},

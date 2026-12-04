@@ -1,13 +1,13 @@
 - id: openslr53
   name: OpenSLR SLR53 (Large Bengali ASR)
   task: speech
-  size: 196k utterances / 229 hrs
+  size: 218,703 utterances; paper reports 229 hrs
   sizeN: 229
   license: CC BY-SA 4.0
   year: 2018
   source: Google crowdsourced speech
   link: https://openslr.org/53/
-  verified: 2026-06-28
+  verified: 2026-12-02
   desc: Crowdsourced Bangladeshi Bangla read speech.
   bibtex: |-
     @inproceedings{Kjartansson_2018, series={sltu_2018}, title={Crowd-Sourced Speech Corpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali}, url={http://dx.doi.org/10.21437/SLTU.2018-11}, DOI={10.21437/sltu.2018-11}, booktitle={6th Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU 2018)}, publisher={ISCA}, author={Kjartansson, Oddur and Sarin, Supheakmungkol and Pipatsrisawat, Knot and Jansche, Martin and Ha, Linne}, year={2018}, month=Aug, pages={52–55}, collection={sltu_2018} }

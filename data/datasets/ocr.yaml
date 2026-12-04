@@ -1,13 +1,13 @@
 - id: banglawriting
   name: BanglaWriting
   task: ocr
-  size: 260 pages, 21,234 annotated words, 32,787 characters
+  size: 260 pages, 21,234 annotated words
   sizeN: 21234
   license: CC BY-NC 3.0
   year: 2020
   source: Mendeley Data v1 (2020-10-19)
   link: https://data.mendeley.com/datasets/r43wkvdk4w/1
-  verified: 2026-10-23
+  verified: 2026-12-02
   desc: Offline Bangla handwriting pages with manually annotated word boxes and Unicode text. The dataset license is CC BY-NC 3.0; the related 2021 Data in Brief article has a separate CC BY 4.0 license.
   bibtex: |-
     @misc{https://doi.org/10.17632/r43wkvdk4w.1,

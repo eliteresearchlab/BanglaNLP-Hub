@@ -394,7 +394,7 @@
   title: "Optimizing BERT for Bengali Emotion Classification: Evaluating Knowledge Distillation, Pruning, and Quantization"
   authors: Rahman et al.
   venue: Computer Modeling in Engineering & Sciences
-  year: 2024
+  year: 2025
   link: https://doi.org/10.32604/cmes.2024.058329
   task: sentiment
 - id: tanjum-etal-2024-predicting-customer-sentiment-bengali-food
@@ -665,7 +665,7 @@
   task: sentiment
 - id: emotion-p
   title: "BEmoC: A Corpus for Identifying Emotion in Bengali Texts"
-  authors: Das et al.
+  authors: Iqbal et al.
   venue: SN Computer Science
   year: 2022
   link: https://link.springer.com/article/10.1007/s42979-022-01028-w
@@ -814,7 +814,7 @@
   task: sentiment
 - id: absa-p
   title: Datasets for Aspect-Based Sentiment Analysis in Bangla and Its Baseline Evaluation
-  authors: Rahman & Dey
+  authors: Rahman and Dey
   venue: MDPI Data
   year: 2018
   link: https://www.mdpi.com/2306-5729/3/2/15

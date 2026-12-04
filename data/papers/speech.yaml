@@ -227,7 +227,7 @@
   title: "Exploring Bengali speech for gender classification: machine learning and deep learning approaches"
   authors: Arpita et al.
   venue: Bulletin of Electrical Engineering and Informatics
-  year: 2024
+  year: 2025
   link: https://doi.org/10.11591/eei.v14i1.8146
   task: speech
 - id: arxiv-2403-20084
@@ -289,10 +289,11 @@
 - id: oodspeech-p
   title: "OOD-Speech: A Large Bengali Speech Recognition Dataset for Out-of-Distribution Benchmarking"
   authors: Rakib et al.
-  venue: Interspeech
+  venue: arXiv
   year: 2023
   link: https://arxiv.org/abs/2305.09688
   task: speech
+  note: Accepted at Interspeech 2023 and later withdrawn from its proceedings.
 - id: nandi-etal-2023-pseudo
   title: Pseudo-Labeling for Domain-Agnostic Bangla Automatic Speech Recognition
   authors: Nandi et al.
@@ -494,7 +495,7 @@
   authors: Kjartansson et al.
   venue: SLTU
   year: 2018
-  link: https://research.google/pubs/pub47347/
+  link: https://doi.org/10.21437/sltu.2018-11
   task: speech
   note: OpenSLR 53.
 - id: bhowmik-etal-2018-manner-articulation-bengali-phoneme-classification
@@ -618,7 +619,7 @@
   task: speech
 - id: mijanur-etal-2012-continuous-bangla-speech-segmentation-short
   title: Continuous Bangla Speech Segmentation using Short-term Speech Features Extraction Approaches
-  authors: Mijanur et al.
+  authors: Rahman et al.
   venue: International Journal of Advanced Computer Science and Applications
   year: 2012
   link: https://doi.org/10.14569/ijacsa.2012.031121
@@ -694,7 +695,7 @@
   link: https://aclanthology.org/P07-2056/
   task: speech
 - id: mandal-etal-2007-epoch-synchronous-non-overlap-add
-  title: Epoch synchronous non-overlap-add (ESNOLA) method-based concatenative speech synthesis system for Bangla.
+  title: Epoch synchronous non-overlap-add (ESNOLA) method-based concatenative speech synthesis system for Bangla
   authors: Mandal et al.
   venue: SSW
   year: 2007

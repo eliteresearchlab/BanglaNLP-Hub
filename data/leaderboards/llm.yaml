@@ -4,7 +4,7 @@
   rows: []
 - dataset: breaso
   label: B-REASO
-  metric: Accuracy (answer-only)
+  metric: Accuracy (five shot, answer only, mean over subjects)
   rows:
     - model: Claude-3.5-Sonnet
       score: "68.53"

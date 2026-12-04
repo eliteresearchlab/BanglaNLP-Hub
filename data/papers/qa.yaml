@@ -64,7 +64,7 @@
 - id: saha-etal-2025-benchmarking
   title: "Benchmarking Bangla Causality: A Dataset of Implicit and Explicit Causal Sentences and Cause-Effect Relations"
   authors: Saha et al.
-  venue: IJCNLP
+  venue: Findings IJCNLP
   year: 2025
   link: https://aclanthology.org/2025.findings-ijcnlp.46/
   task: qa

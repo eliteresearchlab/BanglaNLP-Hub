@@ -354,7 +354,7 @@
 - id: hosain-morol-2025-intrinsic
   title: Intrinsic Linguistic Bias in Formal vs. Informal Bengali Pragmatics with Progressive Context Inflation
   authors: Hosain et al.
-  venue: IJCNLP
+  venue: Findings IJCNLP
   year: 2025
   link: https://aclanthology.org/2025.findings-ijcnlp.21/
   task: llm
@@ -689,7 +689,7 @@
   authors: Diskin et al.
   venue: NeurIPS
   year: 2021
-  link: https://arxiv.org/abs/2106.10207
+  link: https://proceedings.neurips.cc/paper_files/paper/2021/hash/41a60377ba920919939d83326ebee5a1-Abstract.html
   task: llm
   note: Collaboratively trained Bangla ALBERT.
 - id: eyamin-etal-2019-stochastic-lm-autocomplete
@@ -712,4 +712,18 @@
   venue: International Journal in Foundations of Computer Science & Technology
   year: 2015
   link: https://doi.org/10.5121/ijfcst.2015.5607
+  task: llm
+- id: arxiv-2607-22859
+  title: "PatiGonit22K: A Comprehensive Dataset for Solving Complex Bengali MWPs"
+  authors: Kundu et al.
+  venue: arXiv
+  year: 2026
+  link: http://arxiv.org/abs/2607.22859
+  task: llm
+- id: arxiv-2608-02941
+  title: "Aligned in Form, Not in Meaning: The Comprehension - Containment Decoupling of LLM Safety in Low-Resource Bangla Derogatory Speech"
+  authors: Habib et al.
+  venue: arXiv
+  year: 2026
+  link: http://arxiv.org/abs/2608.02941
   task: llm
