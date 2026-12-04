@@ -85,6 +85,36 @@ is a maintainer decision.
 
 The pinned [Indic to English model API](https://huggingface.co/api/models/ai4bharat/indictrans2-indic-en-1B/revision/ac3daf0ecd37be3b6957764a9179ab2b07fa9d6a) and [English to Indic model API](https://huggingface.co/api/models/ai4bharat/indictrans2-en-indic-1B/revision/89cd0007fd7b9e0693a2fd4404d187e07dac79fd) report MIT, automatic gated access, `ben_Beng` language support, and architecture `IndicTransForConditionalGeneration`. The [official project](https://github.com/AI4Bharat/IndicTrans2/blob/4f08e39cc6bf13cd62e2445dc725f22bff1a9219/README.md#multilingual-translation-models) identifies both artifacts as base benchmarking models and lists their translation directions. The catalog leaves `stage` unset because the cards do not establish it.
 
+## Inbox triage of ACL and arXiv candidates (2026-11-30)
+
+The inbox held 72 ACL and arXiv candidates. Each abstract was read on the ACL
+Anthology page, in the PDF, or through the arXiv API before any decision.
+
+- **Filed (5).** `guo-etal-2023-pipeline` under `ocr` (its abstract frames the
+  work as Bangla OCR), `sinha-etal-2016-effect` under `readab` (sentence
+  complexity and comprehension), `arxiv-2607-22859` (PatiGonit22K, math word
+  problems) and `arxiv-2608-02941` (an audit of LLM safety on Bangla derogatory
+  speech) under `llm`, and `arxiv-2607-12336` (health misinformation detection)
+  under `textcls`. Fields come from the anthology BibTeX and the arXiv API.
+  Crossref lists no published version of the three preprints.
+- **Removed (17).** 16 were already in the catalog by the same link. I11-1067 is
+  not about Bangla: "BN" in its title means Bayesian network, and the paper never
+  mentions Bangla or Bengali. It entered through the `bn-` term in the ACL title
+  filter of `discover.ts`, which matched no other candidate or published paper and
+  is now removed.
+- **Not filed by promote.** `classify()` would have filed `arxiv-2608-02941`
+  under `speech` from "Derogatory Speech" and I11-1067 under `dialogue`. The
+  hate rule now also matches "derogatory" and "slur".
+- **Left in the inbox (50).** 22 arXiv candidates whose titles are not about
+  Bangla. 28 that no catalog task fits: wordnets and lexicons (BanglaNet, WordNet
+  enrichment, DiMLex-Bangla, semantic lexicons and similarity, a universal lexicon,
+  multiword expressions, noun compounds), word embeddings and analogies, code-mixing
+  studies and language identification, search (Anwesha), knowledge graphs
+  (BanglaAutoKG), event detection, claim spans, answer grading, a generic
+  fine-tuning method (LP-FT-LoRA), CoCNN, an input method, a dyslexia tool,
+  visual word recognition, corpora (VACASPATI, BLAD, Oral to Web), a lexical
+  history study, and a trauma screening tool. A new task would be needed first.
+
 ## ACL Anthology additions (2026-11-24)
 
 Swept every Anthology title naming Bangla, Bengali, Sylheti or Chakma against the catalog

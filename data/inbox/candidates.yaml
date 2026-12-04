@@ -17973,20 +17973,6 @@
   year: 2026
   authors: Sakhawat et al.
   venue: arXiv
-- source: acl
-  kind: paper
-  title: "BNLI: A Linguistically-Refined Bengali Dataset for Natural Language Inference"
-  link: https://aclanthology.org/2026.chipsal-1.9/
-  year: 2026
-  authors: Haque et al.
-  venue: Proceedings of the Second workshop on Challenges in Processing {S}outh {A}sian Languages ({CH}i{PSAL}2026)
-- source: acl
-  kind: paper
-  title: "BornoDrishti: Leveraging Vision Encoders and Domain-Adaptive Learning for Bangla OCR on Diverse Documents"
-  link: https://aclanthology.org/2026.eacl-industry.20/
-  year: 2026
-  authors: Islam et al.
-  venue: "Proceedings of the 19th Conference of the {E}uropean Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 5: Industry Track)"
 - source: arxiv
   kind: paper
   title: "CBRS: Cognitive Blood Request System with Bilingual Dataset and Dual-Layer Filtering for Multi-Platform Social Streams"
@@ -18027,14 +18013,6 @@
   authors: Dhrubo et al.
   venue: arXiv
   suggestedTask: summ
-- source: arxiv
-  kind: paper
-  title: "Evaluating Health Misinformation in Low-Resource Languages: Integrating Small Language Models with a Culturally-Sensitive Responsible NLP Framework (Bangla as a Case Study)"
-  link: http://arxiv.org/abs/2607.12336
-  year: 2026
-  authors: Farid et al.
-  venue: arXiv
-  suggestedTask: mt
 - source: arxiv
   kind: paper
   title: Evaluating LLMs' Effectiveness on Real-World Consumer Device Repair Questions
@@ -18139,14 +18117,6 @@
   suggestedTask: mt
 - source: arxiv
   kind: paper
-  title: "PatiGonit22K: A Comprehensive Dataset for Solving Complex Bengali MWPs"
-  link: http://arxiv.org/abs/2607.22859
-  year: 2026
-  authors: Kundu et al.
-  venue: arXiv
-  suggestedTask: mt
-- source: arxiv
-  kind: paper
   title: Reliability Gated Multi-Teacher Distillation for Low Resource Abstractive Summarization
   link: http://arxiv.org/abs/2604.03192
   year: 2026
@@ -18210,25 +18180,11 @@
   suggestedTask: mt
 - source: acl
   kind: paper
-  title: "BiCap: Bangla Image Captioning Using Attention-based Encoder-Decoder Architecture"
-  link: https://aclanthology.org/2025.banglalp-1.6/
-  year: 2025
-  authors: Bulbul et al.
-  venue: Proceedings of the Second Workshop on Bangla Language Processing (BLP-2025)
-- source: acl
-  kind: paper
   title: "Enhancing Textual Understanding: Automated Claim Span Identification in English, Hindi, Bengali, and CodeMix"
   link: https://aclanthology.org/2025.ranlp-1.118/
   year: 2025
   authors: Roy et al.
   venue: Proceedings of the 15th International Conference on Recent Advances in Natural Language Processing - Natural Language Processing in the Generative AI Era
-- source: acl
-  kind: paper
-  title: "GraDeT-HTR: A Resource-Efficient Bengali Handwritten Text Recognition System utilizing Grapheme-based Tokenizer and Decoder-only Transformer"
-  link: https://aclanthology.org/2025.emnlp-demos.52/
-  year: 2025
-  authors: Hasan et al.
-  venue: "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations"
 - source: acl
   kind: paper
   title: "LP-FT-LoRA: A Three-Stage PEFT Framework for Efficient Domain Adaptation in Bangla NLP Tasks"
@@ -18245,46 +18201,11 @@
   venue: Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)
 - source: acl
   kind: paper
-  title: "BengaliLCP: A Dataset for Lexical Complexity Prediction in the Bengali Texts"
-  link: https://aclanthology.org/2024.lrec-main.200/
-  year: 2024
-  authors: Ayman et al.
-  venue: Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)
-- source: acl
-  kind: paper
-  title: Advancing Bangla Punctuation Restoration by a Monolingual Transformer-Based Method and a Large-Scale Corpus
-  link: https://aclanthology.org/2023.banglalp-1.3/
-  year: 2023
-  authors: Bijoy et al.
-  venue: Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)
-- source: acl
-  kind: paper
-  title: "BSpell: A CNN-Blended BERT Based Bangla Spell Checker"
-  link: https://aclanthology.org/2023.banglalp-1.2/
-  year: 2023
-  authors: Rahman et al.
-  venue: Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)
-- source: acl
-  kind: paper
   title: "Dy-poThon: A Bangla Sentence-Learning System for Children with Dyslexia"
   link: https://aclanthology.org/2023.icon-1.42/
   year: 2023
   authors: Podder et al.
   venue: Proceedings of the 20th International Conference on Natural Language Processing (ICON)
-- source: acl
-  kind: paper
-  title: "Gold Standard Bangla OCR Dataset: An In-Depth Look at Data Preprocessing and Annotation Processes"
-  link: https://aclanthology.org/2023.emnlp-industry.44/
-  year: 2023
-  authors: Ali et al.
-  venue: "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing: Industry Track"
-- source: acl
-  kind: paper
-  title: "Low-Resource Text Style Transfer for Bangla: Data \\& Models"
-  link: https://aclanthology.org/2023.banglalp-1.5/
-  year: 2023
-  authors: Mukherjee et al.
-  venue: Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)
 - source: acl
   kind: paper
   title: On Evaluation of Bangla Word Analogies
@@ -18294,32 +18215,11 @@
   venue: Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing
 - source: acl
   kind: paper
-  title: Pipeline Enabling Zero-shot Classification for Bangla Handwritten Grapheme
-  link: https://aclanthology.org/2023.banglalp-1.4/
-  year: 2023
-  authors: Guo et al.
-  venue: Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)
-- source: acl
-  kind: paper
-  title: "SynthNID: Synthetic Data to Improve End-to-end Bangla Document Key Information Extraction"
-  link: https://aclanthology.org/2023.banglalp-1.13/
-  year: 2023
-  authors: Monsur et al.
-  venue: Proceedings of the First Workshop on Bangla Language Processing (BLP-2023)
-- source: acl
-  kind: paper
   title: "VACASPATI: A Diverse Corpus of Bangla Literature"
   link: https://aclanthology.org/2023.ijcnlp-main.72/
   year: 2023
   authors: Bhattacharyya et al.
   venue: "Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"
-- source: acl
-  kind: paper
-  title: Visual Question Generation in Bengali
-  link: https://aclanthology.org/2023.mmnlg-1.2/
-  year: 2023
-  authors: Hasan et al.
-  venue: Proceedings of the Workshop on Multimodal, Multilingual Natural Language Generation and Multilingual WebNLG Challenge (MM-NLG 2023)
 - source: acl
   kind: paper
   title: CNN for Modeling Sanskrit Originated Bengali and Hindi Language
@@ -18334,13 +18234,6 @@
   year: 2022
   authors: Das et al.
   venue: Proceedings of the 19th International Conference on Natural Language Processing (ICON)
-- source: acl
-  kind: paper
-  title: "SHONGLAP: A Large Bengali Open-Domain Dialogue Corpus"
-  link: https://aclanthology.org/2022.lrec-1.623/
-  year: 2022
-  authors: Monsur et al.
-  venue: Proceedings of the Thirteenth Language Resources and Evaluation Conference
 - source: acl
   kind: paper
   title: Towards Bengali WordNet Enrichment using Knowledge Graph Completion Techniques
@@ -18385,13 +18278,6 @@
   venue: Proceedings of the 14th International Conference on Natural Language Processing ({ICON}-2017)
 - source: acl
   kind: paper
-  title: Effect of Syntactic Features in Bangla Sentence Comprehension
-  link: https://aclanthology.org/W16-6334/
-  year: 2016
-  authors: Sinha et al.
-  venue: Proceedings of the 13th International Conference on Natural Language Processing
-- source: acl
-  kind: paper
   title: Unraveling the English-Bengali Code-Mixing Phenomenon
   link: https://aclanthology.org/W16-5810/
   year: 2016
@@ -18404,20 +18290,6 @@
   year: 2015
   authors: Rudrapal et al.
   venue: Proceedings of the International Conference Recent Advances in Natural Language Processing
-- source: acl
-  kind: paper
-  title: "Influence of Target Reader Background and Text Features on Text Readability in Bangla: A Computational Approach"
-  link: https://aclanthology.org/C14-1034/
-  year: 2014
-  authors: Sinha et al.
-  venue: "Proceedings of {COLING} 2014, the 25th International Conference on Computational Linguistics: Technical Papers"
-- source: acl
-  kind: paper
-  title: Readability of Bangla News Articles for Children
-  link: https://aclanthology.org/Y14-1037/
-  year: 2014
-  authors: Islam et al.
-  venue: Proceedings of the 28th Pacific Asia Conference on Language, Information and Computing
 - source: acl
   kind: paper
   title: Automatic Identification of Bengali Noun-Noun Compounds Using Random Forest
@@ -18441,25 +18313,11 @@
   venue: Proceedings of the Second Workshop on Advances in Text Input Methods
 - source: acl
   kind: paper
-  title: New Readability Measures for Bangla and Hindi Texts
-  link: https://aclanthology.org/C12-2111/
-  year: 2012
-  authors: Sinha et al.
-  venue: "Proceedings of {COLING} 2012: Posters"
-- source: acl
-  kind: paper
   title: "Semantic Clustering: an Attempt to Identify Multiword Expressions in Bengali"
   link: https://aclanthology.org/W11-0803/
   year: 2011
   authors: Chakraborty et al.
   venue: "Proceedings of the Workshop on Multiword Expressions: from Parsing and Generation to the Real World"
-- source: acl
-  kind: paper
-  title: Training a BN-based user model for dialogue simulation with missing data
-  link: https://aclanthology.org/I11-1067/
-  year: 2011
-  authors: Rossignol et al.
-  venue: Proceedings of 5th International Joint Conference on Natural Language Processing
 - source: acl
   kind: paper
   title: "Benglish Verbs: A Case of Code-mixing in Bengali"
@@ -18769,19 +18627,3 @@
   title: wikimedia/wit_base
   link: https://huggingface.co/datasets/wikimedia/wit_base
   note: 7361 downloads at discovery time
-- source: arxiv
-  kind: paper
-  title: "Aligned in Form, Not in Meaning: The Comprehension - Containment Decoupling of LLM Safety in Low-Resource Bangla Derogatory Speech"
-  link: http://arxiv.org/abs/2608.02941
-  year: 2026
-  authors: Habib et al.
-  venue: arXiv
-  suggestedTask: speech
-- source: arxiv
-  kind: paper
-  title: "BanglaWild: An In-the-Wild Bengali Scene Text Recognition Benchmark for OCR and Vision-Language Models"
-  link: http://arxiv.org/abs/2608.03884
-  year: 2026
-  authors: Shiper et al.
-  venue: arXiv
-  suggestedTask: llm
